@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "npx hardhat test"
+    "test": "npx hardhat test",
+    "test:corridor": "node --test test/corridor.test.mjs",
+    "corridor:dry-run": "node scripts/corridor-agent.mjs --dry-run"
   },
   "keywords": [],
   "author": "",

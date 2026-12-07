@@ -49,6 +49,19 @@ The agent script creates a fresh worker wallet, funds it with 0.1 CELO for gas (
 posts the job, the worker submits the result, the agent verifies it and pays.
 Total spend for the whole live run was ~0.51 CELO (0.402 gas + 0.05 bounty + 0.1 worker funding, of which ~0.06 remains in the worker wallet).
 
+## Stablecoin Corridors extension (USDT → cNGN via Textile FX)
+
+Second-track extension for **Stablecoin Corridors with Textile FX**: a bounty
+funded in USDT is converted USDT → cNGN through Textile FX and paid out in
+cNGN to a Nigerian worker wallet. The swap carries the ERC-8021 attribution
+suffix (Loops-assigned tag `celo_06dad60c3e09`); dry-run is the default and
+broadcasts nothing. Full details: `CORRIDOR.md`.
+
+```bash
+npm run test:corridor      # 20/20 corridor tests
+npm run corridor:dry-run   # live Textile preview + funding gap, no signing
+```
+
 ## Project layout
 
 ```
